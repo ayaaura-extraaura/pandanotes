@@ -86,8 +86,8 @@ button:disabled,[aria-disabled=true]{cursor:not-allowed}
 .scr{flex:1;padding:1rem 20px 1.5rem;padding-top:max(1rem,env(safe-area-inset-top))}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* header */
-.hdr{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:44px}.hdr .ibtn{flex:none}.brand svg{flex:none}
-.brand{display:flex;align-items:center;gap:.625rem;min-width:0;overflow-wrap:anywhere;font-size:1.625rem;font-weight:800;letter-spacing:-.01em}
+.hdr{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;min-height:44px}.hdr .ibtn{flex:none}.brand svg{flex:none}
+.brand{display:flex;align-items:center;gap:.625rem;min-width:0;font-size:1.625rem;font-weight:800;letter-spacing:-.01em}
 .brand .nt2{color:var(--ac)} /* logotype: B7 accent, decorative (WCAG 1.4.3 logotype exception) */
 .ttl{display:flex;align-items:center;gap:.75rem;min-width:0}
 .ttl h1{font-size:1.125rem;font-weight:700;overflow-wrap:anywhere}
@@ -105,14 +105,15 @@ h2{font-size:1.125rem;font-weight:700}h2.sm{font-size:1rem}
 .sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem .5rem;margin:1.25rem 0 .5rem;min-height:44px}
 .lnk{display:inline-flex;align-items:center;gap:2px;font-size:.875rem;font-weight:600;color:var(--pd);min-height:44px;min-width:44px;padding:0 .5rem;border-radius:8px;text-decoration:underline;text-underline-offset:3px}
 /* item cards (same on Home and Library) */
-.card{display:flex;align-items:center;gap:.5rem .75rem;width:100%;background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:1rem;margin-bottom:.75rem;min-height:76px;box-shadow:var(--sh)}
-.c-overdue{border:2px solid var(--od);padding:calc(1rem - 1px)}
+.card{display:flex;align-items:center;gap:.75rem;width:100%;background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:.75rem .875rem;margin-bottom:.625rem;min-height:72px;box-shadow:var(--sh)}
+.c-overdue{border:2px solid var(--od);padding:calc(.75rem - 1px) calc(.875rem - 1px)}
 .c-done{background:var(--bg);box-shadow:none}
 .c-done .ct{text-decoration:line-through;color:var(--k2)}
-.ti{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
-.cb{flex:1;min-width:0}.ct{display:block;font-size:1rem;font-weight:700;overflow-wrap:anywhere}
-.cs{font-size:.875rem;color:var(--k2);display:flex;align-items:flex-start;gap:6px;margin-top:4px}.cs .dot{margin-top:.3rem}
+.ti{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.cb{flex:1;min-width:0}.ct{display:block;font-size:1.0625rem;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.cs{font-size:.8125rem;color:var(--k2);display:block;margin-bottom:2px;overflow-wrap:anywhere}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.cr{flex:none;max-width:44%;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}.cr .st{white-space:normal}.cd{font-size:.8125rem;color:var(--k2)}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
 .st{display:inline-flex;align-items:center;gap:4px;font-size:.8125rem;font-weight:600;padding:4px 9px;border-radius:999px;flex:none;white-space:nowrap}
 .st-overdue{color:var(--od);background:var(--odb);border:1.5px solid var(--od)}
@@ -248,7 +249,7 @@ button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 .toast .grip{flex-basis:100%;display:flex;justify-content:center;margin-top:2px}.toast .grip span{width:36px;height:4px;border-radius:2px;background:var(--k3);opacity:.5}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 /* swipe-left actions on item cards (Home and Library) */
-.swipe{position:relative;margin-bottom:.75rem;border-radius:20px;overflow:hidden;background:var(--bg)}.swipe.crow{margin-bottom:.5rem}
+.swipe{position:relative;margin-bottom:.625rem;border-radius:20px;overflow:hidden;background:var(--bg)}.swipe.crow{margin-bottom:.5rem}
 .swipe .sfront{margin:0;position:relative;z-index:1;transition:transform .22s ease;touch-action:pan-y}
 .swipe.drag .sfront{transition:none}
 .sacts{position:absolute;top:0;right:0;bottom:0;display:flex;visibility:hidden}.swipe.open .sacts,.swipe.drag .sacts{visibility:visible}
@@ -278,6 +279,30 @@ button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 .warnbox strong{color:var(--od)}
 /* Library: folded filters after a search */
 .fold{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .5rem;font-size:.875rem;color:var(--k2);margin:.25rem 0 .25rem}
+
+/* This week: mint panel, icon tile, three tappable figures split by dividers */
+.wkbox{background:var(--tint);border:0;box-shadow:none;padding:1rem}
+.wkh{display:flex;align-items:center;gap:.75rem;margin-bottom:.75rem}
+.wkt{width:44px;height:44px;border-radius:14px;background:var(--surf);display:flex;align-items:center;justify-content:center;flex:none}
+.wkh h2{font-size:1.125rem}.wkh .wk{margin:2px 0 0}
+.wkbox .cnts{flex-wrap:wrap;gap:.25rem 0}
+.wkbox .cnt{background:transparent;border:0;border-radius:12px;min-height:64px;padding:.25rem .75rem;flex:1 1 6.5rem;min-width:0}
+.wkbox .cnt+.cnt{border-left:1.5px solid color-mix(in srgb,var(--p) 30%,transparent);border-radius:0}
+.wkbox .num{display:flex;align-items:center;gap:6px}
+.wkbox .cnt.vf .num{color:var(--vf)}
+.wkbox .cl{overflow-wrap:normal}
+@media (hover:hover){.wkbox .cnt:hover{background:color-mix(in srgb,var(--p) 12%,transparent)}}
+/* add-course sheet */
+.sheet .fl{display:block;font-size:.875rem;font-weight:700;margin:.75rem 0 .375rem}
+.sheet .fld{display:block}
+.sheet .err{margin:.5rem 0 0}
+.sheet .row2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:1.25rem}
+/* empty Capture: illustration (decorative, no text in it) */
+.empty{display:flex;flex-direction:column;align-items:center;text-align:center;margin:1rem 0 1.25rem}
+.empty svg{width:176px;height:176px}
+.empty .pt{font-size:1.25rem;font-weight:800;margin-top:1rem}
+.empty p{color:var(--k2);font-size:.9375rem;margin-top:.375rem}
+.chip.ctint{color:var(--k1)}
 </style>
 </head>
 <body>
@@ -396,7 +421,7 @@ function blankForm(course=''){return {course,title:'',type:'',due:'',toVerify:fa
 const formOf=it=>({course:it.course,title:it.title,type:it.type,due:it.due,toVerify:!!it.toVerify});
 const TOP={home:1,qc:1,library:1};
 function snapshot(){return {screen:S.screen,form:S.form&&{...S.form},orig:S.orig&&{...S.orig},editId:S.editId,resultId:S.resultId};}
-const RESET={open:null,newCourse:null,dateErr:null,cal:null,leave:null,cedit:null,confirm:null};
+const RESET={open:null,newCourse:null,dateErr:null,cal:null,leave:null,cedit:null,confirm:null,addc:null};
 function go(screen,extra={},notif=null){
   if(TOP[screen])S.stack=[];else S.stack.push(snapshot());
   Object.assign(S,RESET,{screen},extra);S.lock=Date.now()+350;render(true);if(notif)showToast(notif);
@@ -423,9 +448,9 @@ function nav(sel){
   return `<nav class="nav" aria-label="Main">${t('home','home','Home',24)}${t('qc','plus','Capture',26)}${t('library','book','Library',24)}</nav>`;
 }
 /* one badge set, used everywhere an item is shown */
-function dateBadge(it){
+function dateBadge(it,short){
   const st=dateStatus(it),d=it.due&&parseISO(it.due);
-  const m={overdue:['warn',OD,'Overdue'],today:['clock',TD,'Due today'],tomorrow:['clock',K1,'Due tomorrow'],upcoming:['cal2',K2,d&&fmtShort(d)],nodate:['cal2',K1,'No due date']}[st];
+  const m={overdue:['warn',OD,'Overdue'],today:['clock',TD,short?'Today':'Due today'],tomorrow:['clock',K1,short?'Tomorrow':'Due tomorrow'],upcoming:['cal2',K2,d&&fmtShort(d)],nodate:['cal2',K1,short?'No date':'No due date']}[st];
   return `<span class="st st-${st}">${ic(m[0],15,m[1],2.2)}<span>${m[2]}</span></span>`;
 }
 const verifyTag=()=>`<span class="st st-verify">${ic('ask',15,VF,2.2)}<span>To verify</span></span>`;
@@ -439,11 +464,13 @@ function spoken(it){
 }
 function itemCard(it){
   const c=courseOf(it.course)||{colour:K3},st=dateStatus(it),d=it.due&&parseISO(it.due);
-  const when=st==='overdue'?' · was due '+fmtShort(d):(st==='today'||st==='tomorrow')?' · '+fmtShort(d):'';
-  const tags=[it.done?doneTag():dateBadge(it),it.toVerify&&verifyTag(),needsDetails(it)&&needsTag()].filter(Boolean).join('');
+  const tags=[it.toVerify&&verifyTag(),needsDetails(it)&&needsTag()].filter(Boolean).join('');
+  const days=d?dayDiff(d):0;
+  const sub=it.done?(d?fmtShort(d):''):st==='nodate'?'':st==='upcoming'?`in ${days} days`:fmtShort(d);
   return `<button class="card${it.done?' c-done':st==='overdue'?' c-overdue':''}" data-act="open" data-id="${it.id}" aria-label="${esc(it.title)}, ${esc(it.course)}${it.type?', '+it.type:''}, ${spoken(it)}. Open details">
-    <span class="ti ctint" style="${tintStyle(c.colour)}">${ic(it.type||'Item',22,K1)}</span>
-    <span class="cb"><span class="ct">${esc(it.title)}</span><span class="cs">${dot(it.course)}<span>${esc(it.course)} · ${it.type||'No type'}${when}</span></span><span class="tags">${tags}</span></span>${ic('fwd',18,K2)}</button>`;
+    <span class="ti ctint" style="${tintStyle(c.colour)}">${ic(it.type||'Item',24,c.colour||K1,2.2)}</span>
+    <span class="cb"><span class="cs">${esc(it.course)} · ${it.type||'No type'}</span><span class="ct">${esc(it.title)}</span>${tags?`<span class="tags">${tags}</span>`:''}</span>
+    <span class="cr">${it.done?doneTag():dateBadge(it,true)}${sub?`<span class="cd">${sub}</span>`:''}</span></button>`;
 }
 /* swipe left on any item card: Done / Delete (the same actions are buttons on Item details) */
 function swipeCard(it){
@@ -499,7 +526,7 @@ function home(){
   const needs=A.filter(needsDetails).sort(byDue),verify=A.filter(i=>i.toVerify).sort(byDue),dated=A.filter(i=>i.due).sort(byDue);
   const week=A.filter(inWeek).length;
   const range=ws.getMonth()===we.getMonth()?`${ws.getDate()}–${we.getDate()} ${MONTHS[we.getMonth()].slice(0,3)}`:`${ws.getDate()} ${MONTHS[ws.getMonth()].slice(0,3)} – ${we.getDate()} ${MONTHS[we.getMonth()].slice(0,3)}`;
-  const cnt=(n,l,f)=>`<button class="cnt" data-act="filter" data-v="${f}" aria-label="${n} ${l}. Show in Library"><span class="num">${n}</span><span class="cl">${l}${ic('fwd',14,K2,2.4)}</span></button>`;
+  const cnt=(n,l,f,k='',icn='')=>`<button class="cnt ${k}" data-act="filter" data-v="${f}" aria-label="${n} ${l}. Show in Library"><span class="num">${n}${icn}</span><span class="cl">${l}${ic('fwd',14,K2,2.4)}</span></button>`;
   const first=DATA.items.length===0;
   const hint=!first&&!DATA.hintSeen&&A.length?`<div class="hintbox">${ic('info',18,K2)}<span>Tip: swipe an item left to mark it done or delete it.</span><button class="x" data-act="hidehint" aria-label="Hide tip">${ic('x',18,K2,2.2)}</button></div>`:'';
   const sec=(key,icn,col,title,list,empty)=>`<div class="sh"><div class="sl">${ic(icn,20,col)}<h2>${title}</h2></div>${moreBtn(key,list.length)}</div>
@@ -507,24 +534,38 @@ function home(){
   return `<main class="scr">
   <header class="hdr"><div class="brand">${LOGO}<span>Panda<span class="nt2">Notes</span></span></div><div class="hdra">${themeBtn()}<button class="ibtn" data-act="tosearch" aria-label="Search all items">${ic('search',20,K1,2.2)}</button></div></header>
   <div class="greet"><h1>Hi, ${esc(clean(STUDENT_NAME)||'there')}</h1><p>${DAYS[today.getDay()]}, ${today.getDate()} ${MONTHS[today.getMonth()]} · Here’s what needs your attention.</p></div>
-  <section class="box" aria-labelledby="wkh"><div class="sl">${ic('cal',20)}<h2 class="sm" id="wkh">This week</h2></div><p class="wk">${range}</p>
-    <div class="cnts">${cnt(week,'Due this week','week')}${cnt(verify.length,'To verify','verify')}${cnt(needs.length,'Needs details','needs')}</div></section>
+  <section class="box wkbox" aria-labelledby="wkh"><div class="wkh"><span class="wkt">${ic('cal',24,P,2.2)}</span><div><h2 id="wkh">This week</h2><p class="wk">${range}</p></div></div>
+    <div class="cnts">${cnt(week,'Due this week','week')}${cnt(verify.length,'To verify','verify','vf',ic('ask',20,VF,2.2))}${cnt(needs.length,'Needs details','needs','',ic('pencil',18,K1,2.2))}</div></section>
   ${first?`<div class="mt24">${emptyBox(['Nothing saved yet','Tap Capture below to add your first item.','It will appear here with its due date.'])}</div>`:`${hint}
   ${sec('needs','pencil',K1,`Needs details (${needs.length})`,needs,`<div class="ph"><p>Nothing needs details</p></div>`)}
   ${verify.length?sec('verify','ask',VF,`To verify (${verify.length})`,verify,''):''}
   ${sec('dated','list',K1,`Upcoming deadlines (${dated.length})`,dated,`<div class="ph"><p>No upcoming deadlines</p></div>`)}`}
   <div class="sh"><div class="sl">${ic('courses',20)}<h2>My courses (${DATA.courses.length})</h2></div>${moreBtn('courses',DATA.courses.length)}</div>
-  ${DATA.courses.length?shownOf('courses',DATA.courses).map(c=>swipeCourse(c,'home')).join(''):`<div class="ph"><p>Your courses will appear here</p></div>`}
+  ${DATA.courses.length?`<div class="chips">${shownOf('courses',DATA.courses).map(c=>`<button class="chip ctint" style="${tintStyle(c.colour)}" data-act="course" data-code="${esc(c.code)}" aria-label="${esc(c.code)} ${esc(c.name)}: show its items">${dot(c.code)}<span>${esc(c.code)}</span></button>`).join('')}</div>`:`<div class="ph"><p>Your courses will appear here</p></div>`}
   </main>${nav('home')}`;
 }
 
+const PANDA=`<svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="96" style="fill:var(--tint)"/>
+<path d="M150 44l12-13M158 60l17-5" stroke="#2EB28D" stroke-width="6" stroke-linecap="round"/>
+<circle cx="62" cy="50" r="18" fill="#17171F"/><circle cx="138" cy="50" r="18" fill="#17171F"/>
+<ellipse cx="100" cy="164" rx="46" ry="34" fill="#fff" stroke="#E3E5EA" stroke-width="2"/>
+<ellipse cx="74" cy="190" rx="15" ry="9" fill="#17171F"/><ellipse cx="126" cy="190" rx="15" ry="9" fill="#17171F"/>
+<ellipse cx="100" cy="84" rx="52" ry="45" fill="#fff" stroke="#E3E5EA" stroke-width="2"/>
+<ellipse cx="78" cy="82" rx="13" ry="17" transform="rotate(-28 78 82)" fill="#17171F"/><ellipse cx="122" cy="82" rx="13" ry="17" transform="rotate(28 122 82)" fill="#17171F"/>
+<path d="M71 85q7-8 14 0M115 85q7-8 14 0" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="66" cy="104" rx="9" ry="5.5" fill="#F6B8C0"/><ellipse cx="134" cy="104" rx="9" ry="5.5" fill="#F6B8C0"/>
+<ellipse cx="100" cy="99" rx="5.5" ry="3.8" fill="#17171F"/><path d="M93 107q3.5 4 7 0q3.5 4 7 0" stroke="#17171F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g transform="rotate(-6 100 156)"><rect x="68" y="130" width="64" height="52" rx="8" fill="#2EB28D"/><rect x="68" y="130" width="11" height="52" rx="4" fill="#12866A"/>
+<rect x="90" y="146" width="32" height="13" rx="3" fill="#E6F9F0"/><path d="M95 152.5h20" stroke="#12866A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73.5" cy="140" r="2.2" fill="#fff"/><circle cx="73.5" cy="156" r="2.2" fill="#fff"/><circle cx="73.5" cy="172" r="2.2" fill="#fff"/></g>
+<ellipse cx="70" cy="150" rx="11" ry="15" fill="#17171F"/><ellipse cx="131" cy="150" rx="11" ry="15" fill="#17171F"/></svg>`;
 /* ---------- Screen 2: Quick Capture start ---------- */
 function qcStart(){
   const rows=DATA.courses.map(c=>swipeCourse(c,'qc')).join('');
-  const addc=`<button class="row addc" data-act="newcourse">${ic('add',20,PD,2.4)}<span style="min-width:0"><span class="rt">Add a new course</span><span class="rs">Then capture its first item</span></span></button>`;
+  const addc=`<button class="row addc" data-act="newcourse">${ic('add',20,PD,2.4)}<span style="min-width:0"><span class="rt">Add a new course</span><span class="rs">Course code and name only</span></span></button>`;
   return `<main class="scr"><header class="hdr"><div class="ttl"><h1 style="font-size:1.75rem">Quick Capture</h1></div></header>
   ${DATA.courses.length?`${addc}<div class="sh" style="margin:.25rem 0 .5rem"><div class="sl">${ic('courses',20)}<h2>Which course is this item for?</h2></div></div>${rows}<p class="fh" style="margin:.25rem 0 0">Swipe a course left to edit or delete it.</p>`
-  :`<div class="ph big" style="margin:1.25rem 0 1rem">${ic('bookE',36,K2,1.8)}<p class="pt">No courses yet</p><p>Add your first course, then capture its first item.</p></div>
+  :`<div class="empty">${PANDA}<p class="pt">No courses yet</p><p>Add a course first. A code and a name are enough.</p></div>
     <button class="btn" data-act="newcourse">${ic('add',20,'#fff',2.6)}<span>Add your first course</span></button>`}
   </main>${nav('qc')}`;
 }
@@ -690,6 +731,18 @@ function leaveSheet(){
     <div class="stack"><button class="btn" data-act="leavestay">Keep editing</button>${ok?`<button class="btn sec" data-act="leavesave">Save and leave</button>`:''}<button class="btn dangerline" data-act="leavego">Discard ${S.screen==='form'?'item':'changes'}</button></div></div></div>`;
 }
 
+/* ---------- add-course sheet: only the course fields, nothing else ---------- */
+function addCourseSheet(){
+  const A=S.addc;if(!A)return '';
+  return `<div class="scrim"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ac-t">
+    <h2 id="ac-t" tabindex="-1">Add a course</h2>
+    <label class="fl" for="ac-code">Course code</label><input class="fld" id="ac-code" data-bind="ac-code" value="${esc(A.code)}" placeholder="e.g. PHYS 191" autocomplete="off" autocapitalize="characters" maxlength="10" aria-describedby="ac-fh${A.err&&A.field==='code'?' ac-err':''}"${A.field==='code'?' aria-invalid="true"':''}>
+    <p class="fh" id="ac-fh">Letters, then numbers, e.g. PHYS 191</p>
+    <label class="fl" for="ac-name">Course name</label><input class="fld" id="ac-name" data-bind="ac-name" value="${esc(A.name)}" placeholder="e.g. General Physics" autocomplete="off" maxlength="60"${A.field==='name'?' aria-invalid="true" aria-describedby="ac-err"':''}>
+    ${A.err?`<p class="err" id="ac-err" role="alert">${ic('warn',18,OD,2.2)}<span>${esc(A.err)}</span></p>`:''}
+    <div class="row2"><button class="btn ghost" data-act="accancel">Cancel</button><button class="btn" data-act="acsave">Add course</button></div></div></div>`;
+}
+
 /* ---------- delete confirmation popup (safe choice first) ---------- */
 function confirmSheet(){
   const C=S.confirm;if(!C)return '';
@@ -714,9 +767,10 @@ function render(resetScroll){
   const a=document.activeElement,key=keyOf(a);
   const sel=a&&a.selectionStart!=null?[a.selectionStart,a.selectionEnd]:null;
   const app=document.getElementById('app');
-  app.innerHTML=SCREENS[S.screen]()+leaveSheet()+confirmSheet();
-  const modal=!!(S.leave||S.confirm);
+  app.innerHTML=SCREENS[S.screen]()+leaveSheet()+confirmSheet()+addCourseSheet();
+  const modal=!!(S.leave||S.confirm||S.addc);
   app.querySelector('main').inert=modal;const nv=app.querySelector('nav');if(nv)nv.inert=modal;
+  if(S.addc&&!S.leave&&!S.confirm){const el=key&&document.getElementById(key);(el&&el.closest('.sheet')?el:app.querySelector('#ac-t')).focus();return;}
   if(modal){const k=app.querySelector('[data-act="leavestay"],[data-act="confirmno"]');k&&k.focus();return;}
   if(resetScroll){window.scrollTo(0,0);const h=app.querySelector('main h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}return;}
   if(key){let el=document.getElementById(key)||[...app.querySelectorAll('[data-act]')].find(e=>keyOf(e)===key);
@@ -729,6 +783,7 @@ const GUARDED=new Set(['tab','back','open','markdone','course','tosearch','filte
 function restore(u){
   if(u.kind==='add'){DATA.items=DATA.items.filter(i=>i.id!==u.id);return note('Item removed',u.title+' was not kept');}
   if(u.kind==='edit'||u.kind==='done'){const it=DATA.items.find(i=>i.id===u.prev.id);if(it)Object.assign(it,u.prev);return note(u.kind==='done'?(u.prev.done?'Marked as done again':'Back to not done'):'Change undone',u.prev.title+' is as it was');}
+  if(u.kind==='cadd'){DATA.courses=DATA.courses.filter(c=>c.code!==u.code||DATA.items.some(i=>i.course===u.code));return note('Course removed',u.code+' was not kept');}
   if(u.kind==='del'){DATA.items.push(u.item);return note(u.item.title+' restored',u.item.course);}
   if(u.kind==='cdel'){DATA.courses.splice(Math.min(u.index,DATA.courses.length),0,u.course);DATA.items.push(...u.items);S.lib.course=u.course.code;return note(u.course.code+' restored',plural(u.items.length,'item')+' back');}
   if(u.kind==='cedit'){const c=courseOf(u.now);if(c){Object.assign(c,u.prev);DATA.items.forEach(i=>{if(i.course===u.now)i.course=u.prev.code;});}if(S.lib.course===u.now)S.lib.course=u.prev.code;return note('Course change undone',u.prev.code+' · '+u.prev.name);}
@@ -765,7 +820,12 @@ function act(actName,d){
   case 'back':back();return;
   case 'pickcourse':{const f=blankForm(d.code);go('form',{form:f,orig:{...f}});return;}
   case 'newitem':{const f=blankForm();go('form',{form:f,orig:{...f}});return;}
-  case 'newcourse':{const f=blankForm();go('form',{form:f,orig:{...f},open:'course',newCourse:{code:'',name:'',err:''}});document.getElementById('nc-code').focus();return;}
+  case 'newcourse':S.addc={code:'',name:'',err:'',field:''};render();return;
+  case 'accancel':S.addc=null;render();focusAct('newcourse');return;
+  case 'acsave':{const A=S.addc,e=courseErr(A.code,A.name,null);
+    if(e){A.err=e.msg;A.field=e.field;render();document.getElementById(e.field==='code'?'ac-code':'ac-name').focus();say(e.msg);return;}
+    const code=normCode(A.code),name=clean(A.name);DATA.courses.push({code,name,colour:nextColour()});persist();S.addc=null;render();
+    showToast(note(code+' added',name+'. Tap it to capture an item.',{kind:'cadd',code}));return;}
   case 'toggle':S.open=S.open===d.which?null:d.which;S.newCourse=null;S.dateErr=null;
     if(S.open==='date'){const b=S.form.due?parseISO(S.form.due):today;S.cal={y:b.getFullYear(),m:b.getMonth()};}render();return;
   case 'setcourse':S.form.course=d.code;S.open=null;render();say(d.code+' chosen');return;
@@ -860,6 +920,8 @@ document.addEventListener('input',e=>{
   if(b==='title'){S.form.title=e.target.value;render();}
   if(b==='nc-code'){S.newCourse.code=e.target.value;}
   if(b==='nc-name'){S.newCourse.name=e.target.value;}
+  if(b==='ac-code'){S.addc.code=e.target.value;}
+  if(b==='ac-name'){S.addc.name=e.target.value;}
   if(b==='ce-code'){S.cedit.code=e.target.value;}
   if(b==='ce-name'){S.cedit.name=e.target.value;}
   if(b==='libq'){S.lib.q=e.target.value;if(!norm(S.lib.q))S.lib.fold=false;render();}
@@ -868,13 +930,15 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     if(S.leave){act('leavestay',{});return;}
     if(S.confirm){act('confirmno',{});return;}
+    if(S.addc){act('accancel',{});return;}
     if(S.open){const w=S.open;S.open=null;S.newCourse=null;render();const t=document.querySelector(`[data-which="${w}"]`);if(t)t.focus();return;}
     if(S.cedit){act('ceditcancel',{});return;}
     if(S.notif){hideToast();return;}
   }
-  if(e.key==='Tab'&&(S.leave||S.confirm)){const f=[...document.querySelectorAll('.sheet button')];const i=f.indexOf(document.activeElement);
+  if(e.key==='Tab'&&(S.leave||S.confirm||S.addc)){const f=[...document.querySelectorAll('.sheet button,.sheet input')];const i=f.indexOf(document.activeElement);
     if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus();}}
   const bind=e.target.dataset&&e.target.dataset.bind;
+  if(e.key==='Enter'&&bind&&bind.startsWith('ac-')){e.preventDefault();if(bind==='ac-code')document.getElementById('ac-name').focus();else act('acsave',{});}
   if(e.key==='Enter'&&bind&&bind.startsWith('nc-')){e.preventDefault();act('savecourse',{});}
   if(e.key==='Enter'&&bind&&bind.startsWith('ce-')){e.preventDefault();act('ceditsave',{});}
   if(e.key==='Enter'&&bind==='libq'){e.preventDefault();S.lib.fold=!!norm(S.lib.q);e.target.blur();render();window.scrollTo({top:0});
