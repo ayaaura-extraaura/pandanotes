@@ -75,14 +75,13 @@ button:disabled,[aria-disabled=true]{cursor:not-allowed}
 .scr{flex:1;padding:1rem 20px 1.5rem;padding-top:max(1rem,env(safe-area-inset-top))}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* header */
-.hdr{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:44px}
-.brand{display:flex;align-items:center;gap:.5rem;font-size:1.125rem;font-weight:700}
+.hdr{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:44px}.hdr .ibtn{flex:none}.brand svg{flex:none}
+.brand{display:flex;align-items:center;gap:.625rem;min-width:0;overflow-wrap:anywhere;font-size:1.625rem;font-weight:800;letter-spacing:-.01em}
 .brand .nt2{color:var(--ac)} /* logotype: B7 accent, decorative (WCAG 1.4.3 logotype exception) */
 .ttl{display:flex;align-items:center;gap:.75rem;min-width:0}
 .ttl h1{font-size:1.125rem;font-weight:700;overflow-wrap:anywhere}
 .ibtn{width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center}
-.ibtn:hover{background:var(--tint);border-color:var(--p)}
-.greet{margin:1rem 0 1.25rem}.greet h1{font-size:1.75rem;line-height:1.2;overflow-wrap:anywhere}.greet p{font-size:.875rem;color:var(--k2);margin-top:.25rem}
+.greet{margin:.75rem 0 1rem}.greet h1{font-size:1.25rem;line-height:1.25;overflow-wrap:anywhere}.greet p{font-size:.875rem;color:var(--k2);margin-top:.25rem}
 /* this week box */
 .box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1rem;box-shadow:var(--sh)}
 .sl{display:flex;align-items:center;gap:.5rem;min-width:0}
@@ -90,17 +89,13 @@ h2{font-size:1.125rem;font-weight:700}h2.sm{font-size:1rem}
 .wk{font-size:.875rem;color:var(--k2);margin:.25rem 0 .5rem}
 .cnts{display:flex;flex-wrap:wrap;gap:.5rem}
 .cnt{flex:1 1 5.5rem;min-height:72px;display:flex;flex-direction:column;justify-content:center;padding:.5rem .75rem;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-align:left}
-.cnt:hover{background:var(--tint);border-color:var(--p)}
 .num{font-size:1.75rem;font-weight:700;line-height:1.15}
 .cl{font-size:.8125rem;font-weight:600;color:var(--k2);display:flex;align-items:center;gap:4px}
-.sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem .5rem;margin:1.5rem 0 .75rem;min-height:44px}
+.sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem .5rem;margin:1.25rem 0 .5rem;min-height:44px}
 .lnk{display:inline-flex;align-items:center;gap:2px;font-size:.875rem;font-weight:600;color:var(--pd);min-height:44px;min-width:44px;padding:0 .5rem;border-radius:8px;text-decoration:underline;text-underline-offset:3px}
-.lnk:hover{background:var(--tint)}
 /* item cards (same on Home and Library) */
 .card{display:flex;align-items:center;gap:.5rem .75rem;width:100%;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1rem;margin-bottom:.75rem;min-height:76px;box-shadow:var(--sh)}
-.card:hover{background:var(--tint);border-color:var(--p);box-shadow:inset 0 0 0 1px var(--p),var(--sh)}
 .c-overdue{border:2px solid var(--od);padding:calc(1rem - 1px)}
-.c-overdue:hover{background:var(--odb);border-color:var(--od);box-shadow:var(--sh)}
 .c-done{background:var(--bg);box-shadow:none}
 .c-done .ct{text-decoration:line-through;color:var(--k2)}
 .ti{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
@@ -118,14 +113,12 @@ h2{font-size:1.125rem;font-weight:700}h2.sm{font-size:1rem}
 .st-done{color:var(--pd);background:var(--tint);border:1.5px solid var(--pd)}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem}
 .chip{display:flex;align-items:center;gap:.5rem;min-height:44px;padding:.25rem 1rem;border-radius:999px;font-size:.875rem;font-weight:600;border:1.5px solid transparent}
-.chip:hover{border-color:var(--p)}
 .ph{border:1.5px dashed var(--k3);border-radius:20px;padding:1rem;text-align:center;font-size:.875rem;color:var(--k2);background:#fff}
 .ph.big{padding:1.5rem 1rem;display:flex;flex-direction:column;align-items:center;gap:4px}
 .ph .pt{font-size:1rem;font-weight:700;color:var(--k1);margin-top:.5rem}
 /* bottom bar */
 .nav{display:flex;background:#fff;border-top:1px solid var(--line);padding:8px 0 max(12px,env(safe-area-inset-bottom));position:sticky;bottom:0;z-index:3}
 .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.8125rem;font-weight:600;color:var(--k2);min-height:56px;justify-content:center;position:relative;border-radius:16px;margin:0 6px}
-.tab:hover{background:var(--tint);color:var(--pd)}.tab:hover svg *{stroke:var(--pd)}
 .tab.sel{color:var(--p)}.tab.sel svg *{stroke:var(--p)}
 .tab.sel:after{content:"";position:absolute;bottom:-4px;width:28px;height:3px;border-radius:2px;background:currentColor}
 /* notification (stays until closed or the student moves on) */
@@ -134,33 +127,26 @@ h2{font-size:1.125rem;font-weight:700}h2.sm{font-size:1rem}
 .nt{font-size:1rem;font-weight:700;overflow-wrap:anywhere}.ns{font-size:.875rem;color:var(--k2);margin-top:2px}
 .nact{display:flex;align-items:center;margin-left:auto}
 .undo{min-height:44px;padding:0 .75rem;border-radius:10px;font-weight:700;color:var(--pd);text-decoration:underline;text-underline-offset:3px}
-.undo:hover{background:#fff}
 .x{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center}
-.x:hover{background:#fff}
 /* buttons */
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:.5rem 1rem;border-radius:16px;background:var(--p);color:#fff;font-size:1rem;font-weight:600;width:100%;text-align:center}
-.btn:hover:not(:disabled){background:var(--pd)}
 .btn:active:not(:disabled){transform:scale(.99)}
 .btn:disabled{background:var(--dis);color:var(--k2)}
 .btn.sec{background:#fff;color:var(--pd);border:1.5px solid var(--pd);min-height:48px}
-.btn.sec:hover:not(:disabled){background:var(--tint)}
 .btn.ghost{background:#fff;color:var(--k1);border:1.5px solid var(--k3);min-height:48px}
-.btn.ghost:hover{background:var(--tint);border-color:var(--p)}
 .btn.dangerline{background:#fff;color:var(--od);border:1.5px solid var(--od);min-height:48px}
-.btn.dangerline:hover{background:var(--odb)}
-.btn.danger{background:var(--od);color:#fff;min-height:48px}.btn.danger:hover:not(:disabled){background:#8F1B2E}
+.btn.danger{background:var(--od);color:#fff;min-height:48px}
 .two{display:flex;gap:.5rem;flex-wrap:wrap}.two>.btn{flex:1 1 8rem;width:auto}
 .stack{display:grid;gap:.5rem}
 .row{display:flex;align-items:center;gap:.75rem;width:100%;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 16px;margin-bottom:.75rem;min-height:72px;box-shadow:var(--sh)}
-.row:hover{background:var(--tint);border-color:var(--p)}.row .dot{width:12px;height:12px}
+.row .dot{width:12px;height:12px}
 .rt{display:block;font-size:1rem;font-weight:700}.rs{display:block;font-size:.875rem;color:var(--k2);margin-top:2px}
 .row .chev{margin-left:auto}
 /* form */
-.lab{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin:1.25rem 0 .5rem;min-height:24px}
+.lab{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin:1rem 0 .5rem;min-height:24px}
 .lab .l{display:flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:600}
 .tag{font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:8px}.req{color:var(--pd);background:var(--tint)}.opt{color:var(--k2);background:var(--bg);border:1px solid var(--line)}
 .fld{min-height:52px;width:100%;background:#fff;border:1px solid var(--k3);border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:.5rem 14px;font-size:1rem;gap:8px;text-align:left}
-button.fld:hover,input.fld:hover{border-color:var(--p)}
 input.fld{display:block}
 input.fld::placeholder{color:var(--ph);opacity:1}
 .fld.dup{border:2px solid var(--od);padding:.5rem 13px}
@@ -170,7 +156,6 @@ input.fld::placeholder{color:var(--ph);opacity:1}
 .open{border:2px solid var(--p);border-radius:14px;background:#fff;overflow:hidden}
 .open .fld{border:0;border-bottom:1px solid var(--line);border-radius:0}
 .optr{display:flex;align-items:center;gap:.75rem;min-height:44px;width:100%;padding:.375rem 14px;font-size:1rem;text-align:left}
-.optr:hover{background:var(--tint)}
 .optr.oth{border-top:1px solid var(--line);font-weight:600;color:var(--pd)}
 .optr[aria-selected=true]{font-weight:700;background:var(--tint)}
 .optr .ck{margin-left:auto}
@@ -179,30 +164,26 @@ input.fld::placeholder{color:var(--ph);opacity:1}
 .err{display:flex;gap:6px;align-items:flex-start;font-size:.875rem;color:var(--od);font-weight:600;margin-top:.375rem}
 .dupl{display:flex;align-items:center;gap:4px;font-size:.8125rem;font-weight:600;color:var(--od)}
 .ox{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;font-weight:600;color:var(--pd);text-decoration:underline;text-underline-offset:3px;padding:0 6px;margin-left:-6px;border-radius:8px}
-.ox:hover{background:var(--tint)}
 .hint{display:flex;align-items:flex-start;justify-content:center;gap:6px;font-size:.875rem;color:var(--k2);margin-top:.625rem;text-align:center}
 .ns2{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--k2);font-size:.9375rem}
-.sw{display:flex;align-items:center;justify-content:space-between;gap:.75rem;width:100%;min-height:56px;background:#fff;border:1px solid var(--k3);border-radius:14px;padding:.625rem 14px;text-align:left}
-.sw:hover{border-color:var(--p)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:.75rem;width:100%;min-height:56px;background:#fff;border:1px solid var(--k3);border-radius:14px;padding:.5rem .5rem .5rem 14px;text-align:left}
 .sw .swt{display:block;font-size:1rem;font-weight:600}.sw .sws{display:block;font-size:.8125rem;color:var(--k2);margin-top:2px}
 .tog{width:52px;height:30px;border-radius:999px;background:#fff;border:2px solid var(--k3);position:relative;flex:none}
 .tog:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--k3)}
-.sw[aria-checked=true] .tog{background:var(--vf);border-color:var(--vf)}
-.sw[aria-checked=true] .tog:after{left:25px;background:#fff}
+.swbtn[aria-checked=true] .tog{background:var(--vf);border-color:var(--vf)}
+.swbtn[aria-checked=true] .tog:after{left:25px;background:#fff}
 .togl{font-size:.75rem;font-weight:700;color:var(--k2);min-width:2rem;text-align:right}
-.sw[aria-checked=true] .togl{color:var(--vf)}
+.swbtn[aria-checked=true] .togl{color:var(--vf)}
 /* calendar */
 .mn{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:4px}.mn b{font-size:1rem;text-align:center}
 .ar{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:12px}
-.ar:hover:not(:disabled){background:var(--tint)}.ar:disabled{opacity:.35}
+.ar:disabled{opacity:.35}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:0 2px 8px}
 .wd{min-height:28px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:600;color:var(--k2)}
 .dy{min-height:44px;min-width:0;display:flex;align-items:center;justify-content:center;font-size:.9375rem;border-radius:12px}
-.dy:hover:not(.past){background:var(--tint)}
 .dy.past{color:var(--k3);text-decoration:line-through}
 .dy.today{border:2px solid var(--k1);font-weight:700}
 .dy.picked{background:var(--p);color:#fff;font-weight:700}
-.dy.picked:hover{background:var(--pd)}
 .qd{display:flex;flex-wrap:wrap;gap:.5rem;padding:0 14px 12px}
 .qd .fchip{min-height:44px}
 /* result + details */
@@ -228,7 +209,6 @@ input.fld::placeholder{color:var(--ph);opacity:1}
 .fl2{font-size:.8125rem;font-weight:700;color:var(--k2);margin:.5rem 0 .375rem}
 .fchips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.25rem}
 .fchip{min-height:44px;padding:.25rem .875rem;border-radius:999px;border:1.5px solid var(--k3);background:#fff;font-size:.875rem;font-weight:600;display:flex;align-items:center;gap:.4rem}
-.fchip:hover{background:var(--tint)}
 .fchip[aria-pressed=true]{background:var(--pd);border-color:var(--pd);color:#fff}
 .fchip[aria-pressed=true] svg *{stroke:#fff}
 .fchip[aria-pressed=true] .dot{box-shadow:0 0 0 2px #fff}
@@ -242,10 +222,39 @@ input.fld::placeholder{color:var(--ph);opacity:1}
 .sheet{width:100%;max-width:430px;background:#fff;border-radius:24px 24px 0 0;padding:1.25rem 1.25rem max(1.25rem,env(safe-area-inset-bottom))}
 .sheet h2{margin-bottom:.375rem}.sheet p{font-size:.9375rem;color:var(--k2);margin-bottom:1rem}
 @media (prefers-reduced-motion:no-preference){.notif,.sheet{animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+
+/* hover only on devices that really hover (no "sticky" hover after a tap on phones) */
+@media (hover:hover){.ibtn:hover{background:var(--tint);border-color:var(--p)}.cnt:hover{background:var(--tint);border-color:var(--p)}.lnk:hover{background:var(--tint)}.card:hover{background:var(--tint);border-color:var(--p);box-shadow:inset 0 0 0 1px var(--p),var(--sh)}.c-overdue:hover{background:var(--odb);border-color:var(--od);box-shadow:var(--sh)}.chip:hover{border-color:var(--p)}.tab:hover{background:var(--tint);color:var(--pd)}.tab:hover svg *{stroke:var(--pd)}.undo:hover{background:#fff}.x:hover{background:#fff}.btn:hover:not(:disabled){background:var(--pd)}.btn.sec:hover:not(:disabled){background:var(--tint)}.btn.ghost:hover{background:var(--tint);border-color:var(--p)}.btn.dangerline:hover{background:var(--odb)}.btn.danger:hover:not(:disabled){background:#8F1B2E}.row:hover{background:var(--tint);border-color:var(--p)}button.fld:hover,input.fld:hover{border-color:var(--p)}.optr:hover{background:var(--tint)}.ox:hover{background:var(--tint)}.sw:hover{border-color:var(--p)}.ar:hover:not(:disabled){background:var(--tint)}.dy:hover:not(.past){background:var(--tint)}.dy.picked:hover{background:var(--pd)}.fchip:hover{background:var(--tint)}}
+button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media (hover:none){.card:active,.row:active,.btn:active:not(:disabled),.chip:active,.fchip:active,.cnt:active,.tab:active,.optr:active,.lnk:active{filter:brightness(.94)}}
+/* toast: drops from the top on every screen; swipe up or wait to dismiss */
+#toast{position:fixed;left:0;right:0;top:0;z-index:30;display:flex;justify-content:center;pointer-events:none;padding:max(10px,env(safe-area-inset-top)) 12px 0}
+.toast{pointer-events:auto;width:100%;max-width:406px;display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .75rem;padding:.625rem .5rem .625rem 1rem;border-radius:18px;background:var(--tint);border:1.5px solid var(--p);box-shadow:0 10px 28px rgba(23,23,31,.22);touch-action:none;transition:transform .28s ease,opacity .28s ease}
+.toast.del{background:var(--odb);border-color:var(--od)}
+.toast.out{transform:translateY(calc(-100% - 24px));opacity:0}
+.toast.drag{transition:none}
+.toast .nb{flex:1 1 9rem;min-width:0}
+.toast .grip{flex-basis:100%;display:flex;justify-content:center;margin-top:2px}.toast .grip span{width:36px;height:4px;border-radius:2px;background:var(--k3);opacity:.5}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+/* swipe-left actions on item cards (Home and Library) */
+.swipe{position:relative;margin-bottom:.75rem;border-radius:20px;overflow:hidden;background:var(--bg)}
+.swipe .card{margin:0;position:relative;z-index:1;transition:transform .22s ease;touch-action:pan-y}
+.swipe.drag .card{transition:none}
+.sacts{position:absolute;top:0;right:0;bottom:0;display:flex}
+.sact{width:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#fff;font-weight:700;font-size:.8125rem;text-align:center}
+.sact.ok{background:var(--pd)}.sact.no{background:var(--od)}
+.hintbox{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px dashed var(--k3);border-radius:14px;padding:.25rem .25rem .25rem .75rem;font-size:.875rem;color:var(--k2);margin-top:.75rem}
+.hintbox span{flex:1}
+/* switch: only the slider toggles */
+.swbtn{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;padding:4px 6px;border-radius:12px;flex:none}
+.fh{font-size:.8125rem;color:var(--k2);margin-top:4px}
+.row.addc{border:1.5px dashed var(--k3);background:#fff;box-shadow:none}
+.row.addc .rt{color:var(--pd)}
 </style>
 </head>
 <body>
 <div id="app"></div>
+<div id="toast"></div>
 <div id="live" class="sr" aria-live="polite" role="status"></div>
 <script>
 /* ---------- constants ---------- */
@@ -271,7 +280,7 @@ const IC={
   undo:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>'
 };
 function ic(n,s=20,c=K1,w=2){return `<svg aria-hidden="true" focusable="false" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" style="flex:none">${IC[n]||IC.Item}</svg>`;}
-const LOGO=`<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#E6F9F0"/><circle cx="6.3" cy="7" r="2.4" fill="${K1}"/><circle cx="17.7" cy="7" r="2.4" fill="${K1}"/><circle cx="12" cy="13" r="7.4" fill="#fff" stroke="#2EB28D" stroke-width="1.2"/><ellipse cx="9.2" cy="12.3" rx="1.7" ry="2.2" fill="${K1}" transform="rotate(-20 9.2 12.3)"/><ellipse cx="14.8" cy="12.3" rx="1.7" ry="2.2" fill="${K1}" transform="rotate(20 14.8 12.3)"/><circle cx="9.4" cy="12" r=".55" fill="#fff"/><circle cx="14.6" cy="12" r=".55" fill="#fff"/><ellipse cx="12" cy="15.8" rx="1.2" ry=".85" fill="${K1}"/></svg>`;
+const LOGO=`<svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#E6F9F0"/><circle cx="6.3" cy="7" r="2.4" fill="${K1}"/><circle cx="17.7" cy="7" r="2.4" fill="${K1}"/><circle cx="12" cy="13" r="7.4" fill="#fff" stroke="#2EB28D" stroke-width="1.2"/><ellipse cx="9.2" cy="12.3" rx="1.7" ry="2.2" fill="${K1}" transform="rotate(-20 9.2 12.3)"/><ellipse cx="14.8" cy="12.3" rx="1.7" ry="2.2" fill="${K1}" transform="rotate(20 14.8 12.3)"/><circle cx="9.4" cy="12" r=".55" fill="#fff"/><circle cx="14.6" cy="12" r=".55" fill="#fff"/><ellipse cx="12" cy="15.8" rx="1.2" ry=".85" fill="${K1}"/></svg>`;
 
 /* ---------- dates: everything is worked out from "today" ---------- */
 const QS=new URLSearchParams(location.search);
@@ -314,6 +323,24 @@ function nextColour(){const used=DATA.courses.map(c=>c.colour.toLowerCase());con
 const byDue=(a,b)=>(a.due||'9999').localeCompare(b.due||'9999')||a.id-b.id;
 const active=()=>DATA.items.filter(i=>!i.done);
 const plural=(n,w)=>n+' '+w+(n===1?'':'s');
+/* input rules (one place for every text field) */
+const CODE_RE=/^([A-Z]{2,5}) ?(\d{3,4}[A-Z]?)$/;
+function normCode(s){const m=clean(s).toUpperCase().match(CODE_RE);return m?m[1]+' '+m[2]:null;}
+const letters=s=>(clean(s).match(/\p{L}/gu)||[]).length;
+const nameOk=s=>{const c=clean(s);return c.length<=60&&letters(c)>=2;};
+const titleOk=s=>{const c=clean(s);return c.length>=2&&c.length<=80&&/[\p{L}\p{N}]/u.test(c);};
+const CODE_MSG='Use 2–5 letters, then 3–4 numbers, e.g. PHYS 191.';
+const NAME_MSG='Use a name with at least 2 letters, e.g. General Physics.';
+function courseErr(code,name,except){
+  const c=normCode(code);
+  if(!clean(code)&&!clean(name))return {msg:'Add the course code and name.',field:'code'};
+  if(!clean(code))return {msg:'Add the course code. '+CODE_MSG,field:'code'};
+  if(!c)return {msg:'“'+clean(code)+'” is not a course code. '+CODE_MSG,field:'code'};
+  if(DATA.courses.some(x=>x!==except&&x.code===c))return {msg:c+' is already one of your courses.',field:'code'};
+  if(!clean(name))return {msg:'Add the course name.',field:'name'};
+  if(!nameOk(name))return {msg:NAME_MSG,field:'name'};
+  return null;
+}
 
 /* status rules (one place, used by Home, Library and Item details) */
 function dateStatus(it){if(!it.due)return 'nodate';const n=dayDiff(parseISO(it.due));return n<0?'overdue':n===0?'today':n===1?'tomorrow':'upcoming';}
@@ -328,28 +355,28 @@ function findDuplicate(course,title,type,excludeId){
 }
 
 /* ---------- UI state ---------- */
-let S={screen:'home',stack:[],showAll:false,notif:null,form:null,orig:null,open:null,newCourse:null,editId:null,resultId:null,cal:null,dateErr:null,
-       leave:null,lib:{q:'',status:'all',course:''},cedit:null,cdel:false};
+let S={screen:'home',stack:[],more:{},notif:null,confirm:null,lock:0,form:null,orig:null,open:null,newCourse:null,editId:null,resultId:null,cal:null,dateErr:null,
+       leave:null,lib:{q:'',status:'all',course:''},cedit:null};
 function blankForm(course=''){return {course,title:'',type:'',due:'',toVerify:false};}
 const formOf=it=>({course:it.course,title:it.title,type:it.type,due:it.due,toVerify:!!it.toVerify});
 const TOP={home:1,qc:1,library:1};
 function snapshot(){return {screen:S.screen,form:S.form&&{...S.form},orig:S.orig&&{...S.orig},editId:S.editId,resultId:S.resultId};}
-const RESET={open:null,newCourse:null,dateErr:null,cal:null,leave:null,cedit:null,cdel:false};
+const RESET={open:null,newCourse:null,dateErr:null,cal:null,leave:null,cedit:null,confirm:null};
 function go(screen,extra={},notif=null){
   if(TOP[screen])S.stack=[];else S.stack.push(snapshot());
-  Object.assign(S,RESET,{screen,notif},extra);render(true);
+  Object.assign(S,RESET,{screen},extra);S.lock=Date.now()+350;render(true);if(notif)showToast(notif);
 }
 function back(notif=null){
   const pv=S.stack.pop();
   if(!pv){go('home',{},notif);return;}
-  Object.assign(S,RESET,pv,{notif});
+  Object.assign(S,RESET,pv);S.lock=Date.now()+350;
   if(S.screen==='details'&&!DATA.items.some(i=>i.id===S.editId)){back(notif);return;}
   if(S.screen==='details'){const it=DATA.items.find(i=>i.id===S.editId);S.form=formOf(it);S.orig=formOf(it);}
   if(S.screen==='result'){go('home',{},notif);return;}
-  render(true);
+  render(true);if(notif)showToast(notif);
 }
 function say(t){const l=document.getElementById('live');l.textContent='';setTimeout(()=>l.textContent=t,40);}
-function note(title,sub,undo){say(title+'. '+sub);return {title,sub,undo:undo||null};}
+function note(title,sub,undo,tone){say(title+'. '+sub);return {title,sub,undo:undo||null,tone:tone||'ok'};}
 const dirty=()=>(S.screen==='form'||S.screen==='details')&&S.form&&S.orig&&JSON.stringify(S.form)!==JSON.stringify(S.orig);
 
 /* ---------- shared pieces ---------- */
@@ -383,10 +410,35 @@ function itemCard(it){
     <span class="ti" style="background:${tintOf(c.colour)}">${ic(it.type||'Item',22,K1)}</span>
     <span class="cb"><span class="ct">${esc(it.title)}</span><span class="cs">${dot(it.course)}<span>${esc(it.course)} · ${it.type||'No type'}${when}</span></span><span class="tags">${tags}</span></span>${ic('fwd',18,K2)}</button>`;
 }
-function notifHtml(){
-  const n=S.notif;if(!n)return '';
-  return `<div class="notif" role="status">${ic('check',26,P,2.2)}<div class="nb"><div class="nt">${esc(n.title)}</div><div class="ns">${esc(n.sub)}</div></div>
-  <div class="nact">${n.undo?`<button class="undo" data-act="undo">Undo</button>`:''}<button class="x" data-act="closenotif" aria-label="Close message">${ic('x',20,K2,2.2)}</button></div></div>`;
+/* swipe left on any item card: Done / Delete (the same actions are buttons on Item details) */
+function swipeCard(it){
+  return `<div class="swipe" data-sid="${it.id}"><div class="sacts" aria-hidden="true">
+    <button class="sact ok" data-act="swdone" data-id="${it.id}" tabindex="-1">${ic(it.done?'undo':'tick',22,'#fff',2.4)}<span>${it.done?'Not done':'Done'}</span></button>
+    <button class="sact no" data-act="swdel" data-id="${it.id}" tabindex="-1">${ic('trash',22,'#fff',2.2)}<span>Delete</span></button></div>${itemCard(it)}</div>`;
+}
+/* a list shows 3 items; more than 3 gets See all (n) / See less */
+const LIMIT=3;
+function moreBtn(key,n){return n>LIMIT?`<button class="lnk" data-act="more" data-v="${key}" aria-expanded="${!!S.more[key]}">${S.more[key]?'See less':`See all (${n})`}</button>`:'';}
+const shownOf=(key,list)=>S.more[key]?list:list.slice(0,LIMIT);
+/* toast: drops from the top on every screen; stays 8 s (paused while touched or focused); swipe up, × or wait to dismiss */
+let toastTimer=null,toastEnd=0,toastLeft=0;
+function toastHtml(n){
+  const del=n.tone==='del';
+  return `<div class="toast${del?' del':''} out" role="status" aria-live="polite">${del?ic('trash',24,OD,2.2):ic('check',26,P,2.2)}<div class="nb"><div class="nt">${esc(n.title)}</div><div class="ns">${esc(n.sub)}</div></div>
+  <div class="nact">${n.undo?`<button class="undo" data-act="undo">Undo</button>`:''}<button class="x" data-act="closenotif" aria-label="Close message">${ic('x',20,K2,2.2)}</button></div><div class="grip" aria-hidden="true"><span></span></div></div>`;
+}
+function showToast(n){
+  S.notif=n;const box=document.getElementById('toast');box.innerHTML=toastHtml(n);
+  const t=box.firstElementChild;requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.remove('out')));
+  startToastTimer(8000);
+}
+function startToastTimer(ms){clearTimeout(toastTimer);toastLeft=ms;toastEnd=Date.now()+ms;toastTimer=setTimeout(()=>hideToast(),ms);}
+function pauseToast(){if(!toastTimer)return;clearTimeout(toastTimer);toastTimer=null;toastLeft=Math.max(1500,toastEnd-Date.now());}
+function resumeToast(){if(S.notif&&!toastTimer)startToastTimer(toastLeft);}
+function hideToast(){
+  clearTimeout(toastTimer);toastTimer=null;S.notif=null;
+  const box=document.getElementById('toast'),t=box.firstElementChild;if(!t)return;
+  t.style.transform='';t.classList.remove('drag');t.classList.add('out');setTimeout(()=>{if(!S.notif)box.innerHTML='';},300);
 }
 const emptyBox=(lines,icon)=>`<div class="ph big">${icon||ic('plus',36,P,1.8)}<p class="pt">${lines[0]}</p>${lines.slice(1).map(l=>`<p>${l}</p>`).join('')}</div>`;
 
@@ -397,19 +449,19 @@ function home(){
   const week=A.filter(inWeek).length;
   const range=ws.getMonth()===we.getMonth()?`${ws.getDate()}–${we.getDate()} ${MONTHS[we.getMonth()].slice(0,3)}`:`${ws.getDate()} ${MONTHS[ws.getMonth()].slice(0,3)} – ${we.getDate()} ${MONTHS[we.getMonth()].slice(0,3)}`;
   const cnt=(n,l,f)=>`<button class="cnt" data-act="filter" data-v="${f}" aria-label="${n} ${l}. Show in Library"><span class="num">${n}</span><span class="cl">${l}${ic('fwd',14,K2,2.4)}</span></button>`;
-  const shown=S.showAll?dated:dated.slice(0,3);
   const first=DATA.items.length===0;
-  return `${notifHtml()}<main class="scr">
+  const hint=!first&&!DATA.hintSeen&&A.length?`<div class="hintbox">${ic('info',18,K2)}<span>Tip: swipe an item left to mark it done or delete it.</span><button class="x" data-act="hidehint" aria-label="Hide tip">${ic('x',18,K2,2.2)}</button></div>`:'';
+  const sec=(key,icn,col,title,list,empty)=>`<div class="sh"><div class="sl">${ic(icn,20,col)}<h2>${title}</h2></div>${moreBtn(key,list.length)}</div>
+  ${list.length?shownOf(key,list).map(swipeCard).join(''):empty}`;
+  return `<main class="scr">
   <header class="hdr"><div class="brand">${LOGO}<span>Panda<span class="nt2">Notes</span></span></div><button class="ibtn" data-act="tosearch" aria-label="Search all items">${ic('search',20,K1,2.2)}</button></header>
   <div class="greet"><h1>Hi, ${esc(clean(STUDENT_NAME)||'there')}</h1><p>${DAYS[today.getDay()]}, ${today.getDate()} ${MONTHS[today.getMonth()]} · Here’s what needs your attention.</p></div>
   <section class="box" aria-labelledby="wkh"><div class="sl">${ic('cal',20)}<h2 class="sm" id="wkh">This week</h2></div><p class="wk">${range}</p>
     <div class="cnts">${cnt(week,'Due this week','week')}${cnt(verify.length,'To verify','verify')}${cnt(needs.length,'Needs details','needs')}</div></section>
-  ${first?`<div class="mt24">${emptyBox(['Nothing saved yet','Tap Capture below to add your first item.','It will appear here with its due date.'])}</div>`:`
-  <div class="sh"><div class="sl">${ic('pencil',20)}<h2>Needs details (${needs.length})</h2></div></div>
-  ${needs.length?needs.map(itemCard).join(''):`<div class="ph"><p>Nothing needs details</p></div>`}
-  ${verify.length?`<div class="sh"><div class="sl">${ic('ask',20,VF)}<h2>To verify (${verify.length})</h2></div></div>${verify.map(itemCard).join('')}`:''}
-  <div class="sh"><div class="sl">${ic('list',20)}<h2>Upcoming deadlines</h2></div>${dated.length>3?`<button class="lnk" data-act="seeall" aria-expanded="${S.showAll}">${S.showAll?'Show fewer':`See all (${dated.length})`}</button>`:''}</div>
-  ${shown.length?shown.map(itemCard).join(''):`<div class="ph"><p>No upcoming deadlines</p></div>`}`}
+  ${first?`<div class="mt24">${emptyBox(['Nothing saved yet','Tap Capture below to add your first item.','It will appear here with its due date.'])}</div>`:`${hint}
+  ${sec('needs','pencil',K1,`Needs details (${needs.length})`,needs,`<div class="ph"><p>Nothing needs details</p></div>`)}
+  ${verify.length?sec('verify','ask',VF,`To verify (${verify.length})`,verify,''):''}
+  ${sec('dated','list',K1,`Upcoming deadlines (${dated.length})`,dated,`<div class="ph"><p>No upcoming deadlines</p></div>`)}`}
   <div class="sh"><div class="sl">${ic('courses',20)}<h2>My courses</h2></div></div>
   ${DATA.courses.length?`<div class="chips">${DATA.courses.map(c=>`<button class="chip" style="background:${tintOf(c.colour)}" data-act="course" data-code="${esc(c.code)}" aria-label="${esc(c.code)} ${esc(c.name)}: show its items">${dot(c.code)}<span>${esc(c.code)}</span></button>`).join('')}</div>`:`<div class="ph"><p>Your courses will appear here</p></div>`}
   </main>${nav('home')}`;
@@ -418,12 +470,11 @@ function home(){
 /* ---------- Screen 2: Quick Capture start ---------- */
 function qcStart(){
   const rows=DATA.courses.map(c=>`<button class="row" data-act="pickcourse" data-code="${esc(c.code)}" aria-label="Capture an item for ${esc(c.code)} ${esc(c.name)}">${dot(c.code)}<span style="min-width:0"><span class="rt">${esc(c.code)}</span><span class="rs">${esc(c.name)}</span></span><span class="chev">${ic('fwd',18,K2)}</span></button>`).join('');
-  return `${notifHtml()}<main class="scr"><header class="hdr"><div class="ttl"><h1 style="font-size:1.75rem">Quick Capture</h1></div></header>
-  ${DATA.courses.length?`<p style="font-size:.9375rem;color:var(--k2);margin:.5rem 0 1rem">Tap a course to start with it, or add an item and choose later.</p>
-    <button class="btn" data-act="newitem">${ic('add',20,'#fff',2.6)}<span>Add item</span></button>
-    <div class="sh"><div class="sl">${ic('courses',20)}<h2>My courses (${DATA.courses.length})</h2></div></div>${rows}`
-  :`<div class="ph big" style="margin:1.25rem 0 1rem">${ic('bookE',36,K2,1.8)}<p class="pt">No courses yet</p><p>Add your first item. You can add its course from the course list.</p></div>
-    <button class="btn" data-act="newitem">${ic('add',20,'#fff',2.6)}<span>Add item</span></button>`}
+  const addc=`<button class="row addc" data-act="newcourse">${ic('add',20,PD,2.4)}<span style="min-width:0"><span class="rt">Add a new course</span><span class="rs">Then capture its first item</span></span></button>`;
+  return `<main class="scr"><header class="hdr"><div class="ttl"><h1 style="font-size:1.75rem">Quick Capture</h1></div></header>
+  ${DATA.courses.length?`<p style="font-size:.9375rem;color:var(--k2);margin:.375rem 0 1rem">Which course is this item for?</p>${rows}${addc}`
+  :`<div class="ph big" style="margin:1.25rem 0 1rem">${ic('bookE',36,K2,1.8)}<p class="pt">No courses yet</p><p>Add your first course, then capture its first item.</p></div>
+    <button class="btn" data-act="newcourse">${ic('add',20,'#fff',2.6)}<span>Add your first course</span></button>`}
   </main>${nav('qc')}`;
 }
 
@@ -434,8 +485,8 @@ function courseField(f){
   const val=c?`<span class="fv">${dot(c.code)}<span>${esc(c.code)} · ${esc(c.name)}</span></span>`:`<span class="pht">Choose a course</span>`;
   const trigger=`<button class="fld" data-act="toggle" data-which="course" aria-haspopup="listbox" aria-expanded="${isOpen}" aria-labelledby="lbl-Course" id="f-course">${val}${ic(isOpen?'up':'down',20,isOpen?P:K2,2.2)}</button>`;
   if(!isOpen)return trigger;
-  const nc=S.newCourse?`<div class="newc"><div><label for="nc-code">Course code</label><input class="fld" id="nc-code" data-bind="nc-code" value="${esc(S.newCourse.code)}" placeholder="e.g. PHYS 191" autocomplete="off" autocapitalize="characters"></div>
-      <div><label for="nc-name">Course name</label><input class="fld" id="nc-name" data-bind="nc-name" value="${esc(S.newCourse.name)}" placeholder="e.g. General Physics" autocomplete="off"></div>
+  const nc=S.newCourse?`<div class="newc"><div><label for="nc-code">Course code</label><input class="fld" id="nc-code" data-bind="nc-code" value="${esc(S.newCourse.code)}" placeholder="e.g. PHYS 191" autocomplete="off" autocapitalize="characters" maxlength="10" aria-describedby="nc-fh"${S.newCourse.field==='code'?' aria-invalid="true"':''}><p class="fh" id="nc-fh">Letters, then numbers, e.g. PHYS 191</p></div>
+      <div><label for="nc-name">Course name</label><input class="fld" id="nc-name" data-bind="nc-name" value="${esc(S.newCourse.name)}" placeholder="e.g. General Physics" autocomplete="off" maxlength="60"${S.newCourse.field==='name'?' aria-invalid="true"':''}></div>
       ${S.newCourse.err?`<div class="err" role="alert">${ic('warn',16,OD,2.2)}<span>${esc(S.newCourse.err)}</span></div>`:''}
       <div class="two"><button class="btn ghost" data-act="cancelcourse">Cancel</button><button class="btn sec" data-act="savecourse">Add course</button></div></div>`:'';
   return `<div class="open">${trigger}<div role="listbox" aria-labelledby="lbl-Course">${DATA.courses.map(c=>`<button class="optr" role="option" aria-selected="${f.course===c.code}" data-act="setcourse" data-code="${esc(c.code)}">${dot(c.code)}<span>${esc(c.code)} · ${esc(c.name)}</span>${f.course===c.code?`<span class="ck">${ic('tick',18,PD,2.6)}</span>`:''}</button>`).join('')}
@@ -470,20 +521,21 @@ function dateField(f,notSetStyle){
   </div>`;
 }
 function verifySwitch(f){
-  return `${label('Confirmed?',0)}<button class="sw" role="switch" aria-checked="${!!f.toVerify}" data-act="toggleverify" aria-labelledby="sw-t" aria-describedby="sw-s">
-    <span style="min-width:0"><span class="swt" id="sw-t">I still need to confirm this</span><span class="sws" id="sw-s">${f.toVerify?'On: listed under To verify until you turn this off.':'Turn on if a detail is not sure yet, e.g. a date heard in class.'}</span></span>
-    <span class="togl" aria-hidden="true">${f.toVerify?'On':'Off'}</span><span class="tog" aria-hidden="true"></span></button>`;
+  return `${label('Confirmed?',0)}<div class="sw">
+    <div style="min-width:0"><span class="swt" id="sw-t">I still need to confirm this</span><span class="sws" id="sw-s">${f.toVerify?'On: listed under To verify until you turn this off.':'Turn on if a detail is not sure yet, e.g. a date heard in class.'}</span></div>
+    <button class="swbtn" role="switch" aria-checked="${!!f.toVerify}" data-act="toggleverify" aria-labelledby="sw-t" aria-describedby="sw-s"><span class="togl" aria-hidden="true">${f.toVerify?'On':'Off'}</span><span class="tog" aria-hidden="true"></span></button></div>`;
 }
 function saveState(f,excludeId){
   const dup=findDuplicate(f.course,f.title,f.type,excludeId);
   const miss=[!f.course&&'a course',!norm(f.title)&&'a title'].filter(Boolean);
   let reason='';
   if(miss.length)reason='Add '+miss.join(' and ')+' to save.';
+  else if(!titleOk(f.title))reason='Use at least 2 characters in the title, including a letter or number.';
   else if(dup)reason=`“${dup.title}” is already saved in ${dup.course}${dup.type?' as '+dup.type:''}. Open it, or change the title or type.`;
   return {dup,reason,ok:!reason};
 }
 function titleBlock(f,s,ph){
-  return `${label('Title',1,s.dup?`<span class="dupl">${ic('ban',15,OD,2.2)}Already saved</span>`:'','f-title')}<input class="fld${s.dup?' dup':''}" id="f-title" data-bind="title" value="${esc(f.title)}"${ph?` placeholder="${ph}"`:''} autocomplete="off" maxlength="80" aria-required="true"${s.dup?' aria-invalid="true" aria-describedby="save-hint"':''}>
+  return `${label('Title',1,s.dup?`<span class="dupl">${ic('ban',15,OD,2.2)}Already saved</span>`:'','f-title')}<input class="fld${s.dup?' dup':''}" id="f-title" data-bind="title" value="${esc(f.title)}"${ph?` placeholder="${ph}"`:''} autocomplete="off" maxlength="80" aria-required="true"${s.dup||(norm(f.title)&&!titleOk(f.title))?' aria-invalid="true" aria-describedby="save-hint"':''}>
   ${s.dup?`<button class="ox" data-act="open" data-id="${s.dup.id}">Open existing</button>`:''}`;
 }
 
@@ -524,7 +576,7 @@ function details(){
   const f=S.form,c=courseOf(it.course)||{colour:K3,name:''},s=saveState(f,it.id),ch=dirty();
   const tags=[it.done?doneTag():dateBadge(it),it.toVerify&&verifyTag(),needsDetails(it)&&needsTag()].filter(Boolean).join('');
   const why=!s.ok?s.reason.replace('to save.','to save changes.'):!ch?'No changes yet. Edit a field to save.':'';
-  return `${notifHtml()}<main class="scr">${hdrBack('Item details')}
+  return `<main class="scr">${hdrBack('Item details')}
   <div class="item"><span class="ti" style="background:${tintOf(c.colour)}">${ic(it.type||'Item',24)}</span><div style="min-width:0"><div class="it">${esc(it.title)}</div><div class="is">${dot(it.course)}<span>${esc(it.course)}${c.name?' · '+esc(c.name):''}</span></div><div class="tags">${tags}</div></div></div>
   ${label('Course',1)}${courseField(f)}
   ${titleBlock(f,s,'')}
@@ -550,12 +602,10 @@ function libMatch(i){
 function courseBox(c){
   const n=DATA.items.filter(i=>i.course===c.code).length;
   if(S.cedit)return `<div class="cbox"><h2 class="sm" style="margin-bottom:.5rem">Edit course</h2>
-    <label class="fl" for="ce-code">Course code</label><input class="fld" id="ce-code" data-bind="ce-code" value="${esc(S.cedit.code)}" autocomplete="off" autocapitalize="characters">
-    <label class="fl mt12" for="ce-name">Course name</label><input class="fld" id="ce-name" data-bind="ce-name" value="${esc(S.cedit.name)}" autocomplete="off">
+    <label class="fl" for="ce-code">Course code</label><input class="fld" id="ce-code" data-bind="ce-code" value="${esc(S.cedit.code)}" autocomplete="off" autocapitalize="characters" maxlength="10" aria-describedby="ce-fh"${S.cedit.field==='code'?' aria-invalid="true"':''}><p class="fh" id="ce-fh">Letters, then numbers, e.g. PHYS 191</p>
+    <label class="fl mt12" for="ce-name">Course name</label><input class="fld" id="ce-name" data-bind="ce-name" value="${esc(S.cedit.name)}" autocomplete="off" maxlength="60"${S.cedit.field==='name'?' aria-invalid="true"':''}>
     ${S.cedit.err?`<div class="err" role="alert">${ic('warn',16,OD,2.2)}<span>${esc(S.cedit.err)}</span></div>`:''}
     <div class="two mt12"><button class="btn ghost" data-act="ceditcancel">Cancel</button><button class="btn sec" data-act="ceditsave">Save course</button></div></div>`;
-  if(S.cdel)return `<div class="conf" role="alertdialog" aria-labelledby="cd-t" aria-describedby="cd-d"><p id="cd-t"><b>Delete ${esc(c.code)} · ${esc(c.name)}?</b></p><p id="cd-d">${n?`Its ${plural(n,'item')} will be deleted too.`:'It has no items.'} You can undo this straight after.</p>
-    <div class="two"><button class="btn" data-act="cdelcancel">Keep course</button><button class="btn dangerline" data-act="cdeldo">${ic('trash',18,OD,2.2)}<span>Delete</span></button></div></div>`;
   return `<div class="cbox"><div class="ch">${dot(c.code)}<div style="min-width:0"><div class="rt">${esc(c.code)}</div><div class="rs">${esc(c.name)} · ${plural(n,'item')}</div></div></div>
     <div class="two"><button class="btn ghost" data-act="cedit">${ic('pencil',18,K1,2.2)}<span>Edit course</span></button><button class="btn dangerline" data-act="cdelask">${ic('trash',18,OD,2.2)}<span>Delete course</span></button></div></div>`;
 }
@@ -566,16 +616,16 @@ function library(){
   const c=L.course&&courseOf(L.course);
   const groups=DATA.courses.map(cc=>({c:cc,items:list.filter(i=>i.course===cc.code)})).filter(g=>g.items.length);
   const filtered=norm(L.q)||L.status!=='all'||L.course;
-  return `${notifHtml()}<main class="scr">
+  return `<main class="scr">
   <header class="hdr"><div class="ttl">${S.stack.length?backBtn():''}<h1 style="font-size:${S.stack.length?'1.125rem':'1.75rem'}">Library</h1></div></header>
-  <div class="search" role="search">${ic('search',20,K2)}<label class="sr" for="lib-q">Search items</label><input id="lib-q" data-bind="libq" value="${esc(L.q)}" placeholder="Search title, course or type" autocomplete="off" type="search" enterkeyhint="search">${L.q?`<button class="x" data-act="libq-clear" aria-label="Clear search">${ic('x',18,K2,2.2)}</button>`:''}</div>
+  <div class="search" role="search">${ic('search',20,K2)}<label class="sr" for="lib-q">Search items</label><input id="lib-q" data-bind="libq" value="${esc(L.q)}" placeholder="Search title, course or type" autocomplete="off" type="search" enterkeyhint="search" maxlength="60">${L.q?`<button class="x" data-act="libq-clear" aria-label="Clear search">${ic('x',18,K2,2.2)}</button>`:''}</div>
   <p class="fl2" id="fs">Show</p><div class="fchips" role="group" aria-labelledby="fs">${FILTERS.map(f=>fchip(...f)).join('')}</div>
   ${DATA.courses.length?`<p class="fl2" id="fc">Course</p><div class="fchips" role="group" aria-labelledby="fc"><button class="fchip" data-act="libcourse" data-v="" aria-pressed="${!L.course}">All courses</button>${DATA.courses.map(cchip).join('')}</div>`:''}
   ${c?courseBox(c):''}
   <p class="count" aria-live="polite">${plural(list.length,'item')}${filtered?' match':''}${filtered?` · <button class="ox" style="margin:0" data-act="libclear">Clear all</button>`:''}</p>
   ${DATA.items.length===0?emptyBox(['Nothing saved yet','Tap Capture below to add your first item.']):
     list.length===0?`<div class="ph big">${ic('search',32,K2,1.8)}<p class="pt">No items match</p><p>Try another word, or clear the search and filters.</p></div>`:
-    groups.map(g=>`<h2 class="gh">${dot(g.c.code)}<span>${esc(g.c.code)} · ${esc(g.c.name)} (${g.items.length})</span></h2>${g.items.map(itemCard).join('')}`).join('')}
+    groups.map(g=>`<div class="sh" style="margin:1rem 0 .25rem"><h2 class="gh" style="margin:0">${dot(g.c.code)}<span>${esc(g.c.code)} · ${esc(g.c.name)} (${g.items.length})</span></h2>${moreBtn('g:'+g.c.code,g.items.length)}</div>${shownOf('g:'+g.c.code,g.items).map(swipeCard).join('')}`).join('')}
   </main>${nav('library')}`;
 }
 
@@ -588,6 +638,17 @@ function leaveSheet(){
     <div class="stack"><button class="btn" data-act="leavestay">Keep editing</button>${ok?`<button class="btn sec" data-act="leavesave">Save and leave</button>`:''}<button class="btn dangerline" data-act="leavego">Discard ${S.screen==='form'?'item':'changes'}</button></div></div></div>`;
 }
 
+/* ---------- delete confirmation popup (safe choice first) ---------- */
+function confirmSheet(){
+  const C=S.confirm;if(!C)return '';
+  let t,dsc,keep;
+  if(C.kind==='item'){const it=DATA.items.find(i=>i.id===C.id);if(!it)return '';t=`Delete “${esc(it.title)}”?`;dsc=`${esc(it.course)}${it.type?' · '+it.type:''}. You can undo this for a few seconds afterwards.`;keep='Keep item';}
+  else{const c=courseOf(C.code);if(!c)return '';const n=DATA.items.filter(i=>i.course===c.code).length;t=`Delete ${esc(c.code)} · ${esc(c.name)}?`;dsc=`${n?`Its ${plural(n,'item')} will be deleted too.`:'It has no items.'} You can undo this for a few seconds afterwards.`;keep='Keep course';}
+  return `<div class="scrim"><div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="cf-t" aria-describedby="cf-d">
+    <h2 id="cf-t">${t}</h2><p id="cf-d">${dsc}</p>
+    <div class="stack"><button class="btn" data-act="confirmno">${keep}</button><button class="btn dangerline" data-act="confirmyes">${ic('trash',18,OD,2.2)}<span>Delete</span></button></div></div></div>`;
+}
+
 /* ---------- render ---------- */
 const SCREENS={home,qc:qcStart,form,result,details,library};
 function keyOf(a){return a&&(a.id||a.dataset&&a.dataset.act&&(a.dataset.act+'|'+(a.dataset.id||a.dataset.code||a.dataset.type||a.dataset.iso||a.dataset.which||a.dataset.to||a.dataset.d||a.dataset.v||'')));}
@@ -595,9 +656,10 @@ function render(resetScroll){
   const a=document.activeElement,key=keyOf(a);
   const sel=a&&a.selectionStart!=null?[a.selectionStart,a.selectionEnd]:null;
   const app=document.getElementById('app');
-  app.innerHTML=SCREENS[S.screen]()+leaveSheet();
-  app.querySelector('main').inert=!!S.leave;const nv=app.querySelector('nav');if(nv)nv.inert=!!S.leave;
-  if(S.leave){const k=app.querySelector('[data-act="leavestay"]');k&&k.focus();return;}
+  app.innerHTML=SCREENS[S.screen]()+leaveSheet()+confirmSheet();
+  const modal=!!(S.leave||S.confirm);
+  app.querySelector('main').inert=modal;const nv=app.querySelector('nav');if(nv)nv.inert=modal;
+  if(modal){const k=app.querySelector('[data-act="leavestay"],[data-act="confirmno"]');k&&k.focus();return;}
   if(resetScroll){window.scrollTo(0,0);const h=app.querySelector('main h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}return;}
   if(key){let el=document.getElementById(key)||[...app.querySelectorAll('[data-act]')].find(e=>keyOf(e)===key);
     if(el){el.focus({preventScroll:true});if(sel&&el.setSelectionRange)try{el.setSelectionRange(sel[0],sel[1]);}catch(e){}}}
@@ -616,10 +678,22 @@ function restore(u){
 function act(actName,d){
   if(GUARDED.has(actName)&&dirty()&&!S.leave){S.leave={act:actName,d:{...d}};S.open=null;render();return;}
   switch(actName){
-  case 'closenotif':{S.notif=null;render();say('Message closed');const h=document.querySelector('main h1');if(h){h.setAttribute('tabindex','-1');h.focus();}return;}
-  case 'undo':{const u=S.notif&&S.notif.undo;if(!u)return;S.notif=restore(u);persist();
-    if(S.screen==='details'){const it=DATA.items.find(i=>i.id===S.editId);if(it){S.form=formOf(it);S.orig=formOf(it);}}render();return;}
-  case 'seeall':S.showAll=!S.showAll;render();say(S.showAll?'Showing all deadlines':'Showing the next 3 deadlines');return;
+  case 'closenotif':{hideToast();say('Message closed');const h=document.querySelector('main h1');if(h){h.setAttribute('tabindex','-1');h.focus();}return;}
+  case 'undo':{const u=S.notif&&S.notif.undo;if(!u)return;const n=restore(u);persist();
+    if(S.screen==='details'){const it=DATA.items.find(i=>i.id===S.editId);if(it){S.form=formOf(it);S.orig=formOf(it);}}render();showToast(n);return;}
+  case 'more':S.more[d.v]=!S.more[d.v];render();say(S.more[d.v]?'Showing all':'Showing the first 3');return;
+  case 'hidehint':DATA.hintSeen=true;persist();render();return;
+  case 'swdone':{const it=DATA.items.find(i=>i.id===Number(d.id));if(!it)return;const prev={...it};it.done=!it.done;persist();render();
+    showToast(note(it.done?it.title+' marked as done':it.title+' is not done',it.done?'Find it under Done in Library':'It is back on Home',{kind:'done',prev}));return;}
+  case 'swdel':S.confirm={kind:'item',id:Number(d.id),from:'list'};render();return;
+  case 'confirmno':{const C=S.confirm;S.confirm=null;render();focusAct(C&&C.from==='details'?'delitem':C&&C.kind==='course'?'cdelask':'x');return;}
+  case 'confirmyes':{const C=S.confirm;S.confirm=null;if(!C)return;
+    if(C.kind==='item'){const it=DATA.items.find(i=>i.id===C.id);if(!it){render();return;}DATA.items=DATA.items.filter(i=>i!==it);persist();
+      const n=note(it.title+' deleted',it.course,{kind:'del',item:it},'del');
+      if(C.from==='details'){S.orig={...S.form};back(n);}else{render();showToast(n);}return;}
+    const c=courseOf(C.code),items=DATA.items.filter(i=>i.course===c.code),index=DATA.courses.indexOf(c);
+    DATA.courses.splice(index,1);DATA.items=DATA.items.filter(i=>i.course!==c.code);persist();S.lib.course='';render();
+    showToast(note(c.code+' deleted',items.length?plural(items.length,'item')+' deleted with it':'It had no items',{kind:'cdel',course:c,index,items},'del'));return;}
   case 'tab':if(d.to==='library')S.lib={q:'',status:'all',course:''};go(d.to);return;
   case 'tosearch':S.lib={q:'',status:'all',course:''};go('library');document.getElementById('lib-q').focus();return;
   case 'filter':S.lib={q:'',status:d.v,course:''};S.stack=[];go('library');S.stack=[{screen:'home'}];render(true);return;
@@ -627,14 +701,15 @@ function act(actName,d){
   case 'back':back();return;
   case 'pickcourse':{const f=blankForm(d.code);go('form',{form:f,orig:{...f}});return;}
   case 'newitem':{const f=blankForm();go('form',{form:f,orig:{...f}});return;}
+  case 'newcourse':{const f=blankForm();go('form',{form:f,orig:{...f},open:'course',newCourse:{code:'',name:'',err:''}});document.getElementById('nc-code').focus();return;}
   case 'toggle':S.open=S.open===d.which?null:d.which;S.newCourse=null;S.dateErr=null;
     if(S.open==='date'){const b=S.form.due?parseISO(S.form.due):today;S.cal={y:b.getFullYear(),m:b.getMonth()};}render();return;
   case 'setcourse':S.form.course=d.code;S.open=null;render();say(d.code+' chosen');return;
   case 'othercourse':S.newCourse={code:'',name:'',err:''};render();document.getElementById('nc-code').focus();return;
   case 'cancelcourse':S.newCourse=null;render();focusAct('othercourse');return;
-  case 'savecourse':{const nc=S.newCourse,code=clean(nc.code).toUpperCase(),name=clean(nc.name);
-    if(!code||!name){nc.err=!code&&!name?'Add the course code and name.':!code?'Add the course code.':'Add the course name.';render();document.getElementById(!code?'nc-code':'nc-name').focus();return;}
-    if(DATA.courses.some(c=>norm(c.code)===norm(code))){nc.err=`${code} is already in your courses. Pick it from the list above.`;render();return;}
+  case 'savecourse':{const nc=S.newCourse,e=courseErr(nc.code,nc.name,null);
+    if(e){nc.err=e.msg;nc.field=e.field;render();document.getElementById(e.field==='code'?'nc-code':'nc-name').focus();say(e.msg);return;}
+    const code=normCode(nc.code),name=clean(nc.name);
     DATA.courses.push({code,name,colour:nextColour()});persist();S.form.course=code;S.open=null;S.newCourse=null;render();say(code+' added to your courses and chosen');focusAct('toggle');return;}
   case 'settype':S.form.type=d.type;S.open=null;render();say(d.type?d.type+' chosen':'Type removed');return;
   case 'toggleverify':S.form.toVerify=!S.form.toVerify;render();say(S.form.toVerify?'On: listed under To verify':'Off');return;
@@ -653,39 +728,68 @@ function act(actName,d){
     S.orig={...S.form};back(note(it.title+' updated',it.course+' · '+(needsDetails(it)?'Needs details':fmtShort(parseISO(it.due)))+(it.toVerify?' · To verify':''),{kind:'edit',prev}));return;}
   case 'markdone':{const it=DATA.items.find(i=>i.id===S.editId),prev={...it};it.done=!it.done;persist();S.orig={...S.form};
     back(note(it.done?it.title+' marked as done':it.title+' is not done',it.done?'Find it under Done in Library':'It is back on Home',{kind:'done',prev}));return;}
-  case 'delitem':{const it=DATA.items.find(i=>i.id===S.editId);DATA.items=DATA.items.filter(i=>i!==it);persist();S.orig={...S.form};
-    back(note(it.title+' deleted',it.course,{kind:'del',item:it}));return;}
+  case 'delitem':S.confirm={kind:'item',id:S.editId,from:'details'};render();return;
   case 'libstatus':S.lib.status=d.v;render();return;
-  case 'libcourse':S.lib.course=d.v;S.cedit=null;S.cdel=false;render();return;
-  case 'libclear':S.lib={q:'',status:'all',course:''};S.cedit=null;S.cdel=false;render();say('Search and filters cleared');document.getElementById('lib-q').focus();return;
+  case 'libcourse':S.lib.course=d.v;S.cedit=null;render();return;
+  case 'libclear':S.lib={q:'',status:'all',course:''};S.cedit=null;render();say('Search and filters cleared');document.getElementById('lib-q').focus();return;
   case 'libq-clear':S.lib.q='';render();document.getElementById('lib-q').focus();return;
-  case 'cedit':{const c=courseOf(S.lib.course);S.cedit={code:c.code,name:c.name,err:''};S.notif=null;render();document.getElementById('ce-code').focus();return;}
+  case 'cedit':{const c=courseOf(S.lib.course);S.cedit={code:c.code,name:c.name,err:''};render();document.getElementById('ce-code').focus();return;}
   case 'ceditcancel':S.cedit=null;render();focusAct('cedit');return;
-  case 'ceditsave':{const c=courseOf(S.lib.course),ce=S.cedit,code=clean(ce.code).toUpperCase(),name=clean(ce.name);
-    if(!code||!name){ce.err=!code&&!name?'Add the course code and name.':!code?'Add the course code.':'Add the course name.';render();return;}
-    if(DATA.courses.some(x=>x!==c&&norm(x.code)===norm(code))){ce.err=code+' is already one of your courses.';render();return;}
+  case 'ceditsave':{const c=courseOf(S.lib.course),ce=S.cedit,e=courseErr(ce.code,ce.name,c);
+    if(e){ce.err=e.msg;ce.field=e.field;render();document.getElementById(e.field==='code'?'ce-code':'ce-name').focus();say(e.msg);return;}
+    const code=normCode(ce.code),name=clean(ce.name);
     const prev={code:c.code,name:c.name};
     if(prev.code===code&&prev.name===name){S.cedit=null;render();focusAct('cedit');return;}
     DATA.items.forEach(i=>{if(i.course===c.code)i.course=code;});Object.assign(c,{code,name});S.lib.course=code;S.cedit=null;persist();
-    S.notif=note('Course updated',code+' · '+name,{kind:'cedit',prev,now:code});render();focusAct('undo');return;}
-  case 'cdelask':S.cdel=true;S.notif=null;render();focusAct('cdelcancel');return;
-  case 'cdelcancel':S.cdel=false;render();focusAct('cdelask');return;
-  case 'cdeldo':{const c=courseOf(S.lib.course),items=DATA.items.filter(i=>i.course===c.code),index=DATA.courses.indexOf(c);
-    DATA.courses.splice(index,1);DATA.items=DATA.items.filter(i=>i.course!==c.code);persist();S.lib.course='';S.cdel=false;
-    S.notif=note(c.code+' deleted',items.length?plural(items.length,'item')+' deleted with it':'It had no items',{kind:'cdel',course:c,index,items});render();focusAct('undo');return;}
+    render();showToast(note('Course updated',code+' · '+name,{kind:'cedit',prev,now:code}));return;}
+  case 'cdelask':S.confirm={kind:'course',code:S.lib.course};render();return;
   case 'leavestay':S.leave=null;render();return;
   case 'leavego':case 'leavesave':{const L=S.leave;
     if(actName==='leavesave'){const ok=saveState(S.form,S.screen==='details'?S.editId:null).ok;if(!ok)return;
       if(S.screen==='form'){const f=S.form;DATA.items.push({id:DATA.nextId++,course:f.course,title:clean(f.title),type:f.type,due:f.due,toVerify:!!f.toVerify,done:false});}
       else{const it=DATA.items.find(i=>i.id===S.editId),f=S.form;Object.assign(it,{course:f.course,title:clean(f.title),type:f.type,due:f.due,toVerify:!!f.toVerify});}
       persist();}
-    const saved=actName==='leavesave';S.orig={...S.form};S.leave=null;act(L.act,L.d);if(saved){S.notif=note('Saved','Your item was saved before leaving');render();}return;}
+    const saved=actName==='leavesave';S.orig={...S.form};S.leave=null;act(L.act,L.d);if(saved)showToast(note('Saved','Your item was saved before leaving'));return;}
   }
 }
 document.addEventListener('click',e=>{
+  if(swallow){swallow=false;e.preventDefault();return;}
   const b=e.target.closest('[data-act]');if(!b||b.disabled||b.getAttribute('aria-disabled')==='true'&&b.dataset.act!=='pastday')return;
+  if(Date.now()<S.lock&&!b.closest('#toast'))return;            /* ignore a tap that lands on the next screen (ghost tap) */
+  const open=document.querySelector('.swipe.open');
+  if(open&&b.classList.contains('card')){setSwipe(open,false);return;} /* first tap closes an open swipe */
   act(b.dataset.act,b.dataset);
 });
+/* ---------- gestures: swipe item cards left; swipe the toast up ---------- */
+let sw=null,swallow=false;const SW=168;
+function setSwipe(el,open){el.classList.toggle('open',open);el.classList.remove('drag');const c=el.querySelector('.card');c.style.transform=open?`translateX(-${SW}px)`:'';
+  el.querySelector('.sacts').setAttribute('aria-hidden',String(!open));el.querySelectorAll('.sact').forEach(b=>b.tabIndex=open?0:-1);}
+document.addEventListener('pointerdown',e=>{
+  const t=e.target.closest('.toast');
+  if(t){pauseToast();sw={kind:'toast',el:t,y:e.clientY,x:e.clientX,id:e.pointerId,dir:null};return;}
+  const card=e.target.closest('.swipe .card');
+  document.querySelectorAll('.swipe.open').forEach(o=>{if(!card||o!==card.parentElement)setSwipe(o,false);});
+  if(!card)return;
+  const el=card.parentElement;sw={kind:'card',el,card,x:e.clientX,y:e.clientY,base:el.classList.contains('open')?-SW:0,id:e.pointerId,dir:null};
+});
+document.addEventListener('pointermove',e=>{
+  if(!sw||e.pointerId!==sw.id)return;
+  const dx=e.clientX-sw.x,dy=e.clientY-sw.y;
+  if(!sw.dir){if(Math.abs(dx)<8&&Math.abs(dy)<8)return;sw.dir=Math.abs(dx)>Math.abs(dy)?'h':'v';
+    if(sw.kind==='card'&&sw.dir==='h'){sw.el.classList.add('drag');try{sw.card.setPointerCapture(sw.id);}catch(_){}}
+    if(sw.kind==='toast'&&sw.dir==='v'){sw.el.classList.add('drag');try{sw.el.setPointerCapture(sw.id);}catch(_){}}}
+  if(sw.kind==='card'&&sw.dir==='h'){const x=Math.min(0,Math.max(-SW-24,sw.base+dx));sw.card.style.transform=`translateX(${x}px)`;e.preventDefault();}
+  if(sw.kind==='toast'&&sw.dir==='v'){sw.el.style.transform=`translateY(${Math.min(0,dy)}px)`;e.preventDefault();}
+});
+function endGesture(e){
+  if(!sw||e.pointerId!==sw.id)return;const dx=e.clientX-sw.x,dy=e.clientY-sw.y;
+  if(sw.kind==='card'&&sw.dir==='h'){setSwipe(sw.el,sw.base+dx<-SW/2);swallow=true;setTimeout(()=>swallow=false,350);}
+  if(sw.kind==='toast'){if(sw.dir==='v'&&dy<-30){hideToast();swallow=true;setTimeout(()=>swallow=false,350);}else{sw.el.classList.remove('drag');sw.el.style.transform='';resumeToast();}}
+  sw=null;
+}
+document.addEventListener('pointerup',endGesture);document.addEventListener('pointercancel',endGesture);
+document.getElementById('toast').addEventListener('focusin',pauseToast);
+document.getElementById('toast').addEventListener('focusout',resumeToast);
 document.addEventListener('input',e=>{
   const b=e.target.dataset.bind;if(!b)return;
   if(b==='title'){S.form.title=e.target.value;render();}
@@ -698,11 +802,12 @@ document.addEventListener('input',e=>{
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     if(S.leave){act('leavestay',{});return;}
+    if(S.confirm){act('confirmno',{});return;}
     if(S.open){const w=S.open;S.open=null;S.newCourse=null;render();const t=document.querySelector(`[data-which="${w}"]`);if(t)t.focus();return;}
     if(S.cedit){act('ceditcancel',{});return;}
-    if(S.cdel){act('cdelcancel',{});return;}
+    if(S.notif){hideToast();return;}
   }
-  if(e.key==='Tab'&&S.leave){const f=[...document.querySelectorAll('.sheet button')];const i=f.indexOf(document.activeElement);
+  if(e.key==='Tab'&&(S.leave||S.confirm)){const f=[...document.querySelectorAll('.sheet button')];const i=f.indexOf(document.activeElement);
     if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus();}}
   const bind=e.target.dataset&&e.target.dataset.bind;
   if(e.key==='Enter'&&bind&&bind.startsWith('nc-')){e.preventDefault();act('savecourse',{});}
